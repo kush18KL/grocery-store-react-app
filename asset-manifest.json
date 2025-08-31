@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/grocery-store-react-app/static/css/main.b8b61560.css",
+    "main.js": "/grocery-store-react-app/static/js/main.01d06520.js",
+    "index.html": "/grocery-store-react-app/index.html",
+    "main.b8b61560.css.map": "/grocery-store-react-app/static/css/main.b8b61560.css.map",
+    "main.01d06520.js.map": "/grocery-store-react-app/static/js/main.01d06520.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b8b61560.css",
+    "static/js/main.01d06520.js"
+  ]
+}
